@@ -21,7 +21,7 @@
                 "open_issues": 2,
                 "owner": "mhagiwara",
                 "repo": "100-nlp-papers",
-                "stars": 3846,
+                "stars": 3845,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:16.377Z"
@@ -194,7 +194,7 @@
                 "open_issues": 879,
                 "owner": "google-research",
                 "repo": "bert",
-                "stars": 40018,
+                "stars": 40017,
                 "topics": [
                   "google",
                   "natural-language-processing",
@@ -398,10 +398,10 @@
                 "language": "Python",
                 "license": "LGPL-2.1",
                 "last_commit": "2025-11-01T12:01:39Z",
-                "open_issues": 458,
+                "open_issues": 462,
                 "owner": "piskvorky",
                 "repo": "gensim",
-                "stars": 16519,
+                "stars": 16520,
                 "topics": [
                   "data-mining",
                   "data-science",
@@ -518,11 +518,11 @@
                     "id": 574523116,
                     "language": "MDX",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-29T03:12:54Z",
+                    "last_commit": "2026-11-30T03:15:19Z",
                     "open_issues": 103,
                     "owner": "f",
                     "repo": "prompts.chat",
-                    "stars": 178877,
+                    "stars": 178991,
                     "topics": [
                       "ai",
                       "artificial-intelligence",
@@ -666,7 +666,7 @@
                 "open_issues": 5,
                 "owner": "kmario23",
                 "repo": "deep-learning-drizzle",
-                "stars": 13004,
+                "stars": 13005,
                 "topics": [
                   "artificial-intelligence-algorithms",
                   "artificial-neural-networks",
@@ -783,8 +783,8 @@
                 "id": 55175084,
                 "language": "R",
                 "license": "NOASSERTION",
-                "last_commit": "2026-08-02T19:37:32Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-30T17:48:08Z",
+                "open_issues": 8,
                 "owner": "juliasilge",
                 "repo": "tidytext",
                 "stars": 1208,
@@ -884,7 +884,7 @@
                 "open_issues": 35,
                 "owner": "flairNLP",
                 "repo": "flair",
-                "stars": 14400,
+                "stars": 14399,
                 "topics": [
                   "machine-learning",
                   "named-entity-recognition",
@@ -914,7 +914,7 @@
                 "open_issues": 304,
                 "owner": "jina-ai",
                 "repo": "clip-as-service",
-                "stars": 12841,
+                "stars": 12840,
                 "topics": [
                   "bert",
                   "bert-as-service",
@@ -1314,11 +1314,11 @@
                 "id": 3119517,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T20:25:01Z",
-                "open_issues": 173,
+                "last_commit": "2026-11-30T17:45:00Z",
+                "open_issues": 170,
                 "owner": "py-pdf",
                 "repo": "pypdf",
-                "stars": 10322,
+                "stars": 10323,
                 "topics": [
                   "help-wanted",
                   "pdf",
@@ -1412,11 +1412,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-29T17:57:30Z",
+            "last_commit": "2026-11-30T22:42:00Z",
             "open_issues": 172,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80556,
+            "stars": 80592,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -1438,11 +1438,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-29T17:57:30Z",
+            "last_commit": "2026-11-30T22:42:00Z",
             "open_issues": 172,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80556,
+            "stars": 80592,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -1468,7 +1468,7 @@
             "open_issues": 12,
             "owner": "niderhoff",
             "repo": "nlp-datasets",
-            "stars": 6011,
+            "stars": 6012,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:16.377Z"
@@ -1634,11 +1634,11 @@
             "id": 21872392,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T18:41:27Z",
+            "last_commit": "2026-11-30T14:46:58Z",
             "open_issues": 42,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74939,
+            "stars": 74945,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:16.377Z"
@@ -1656,10 +1656,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-20T23:32:14Z",
-            "open_issues": 5,
+            "open_issues": 9,
             "owner": "keon",
             "repo": "awesome-nlp",
-            "stars": 19192,
+            "stars": 19194,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1699,7 +1699,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:29:01.088Z",
+    "last_updated": "2026-12-01T08:59:49.793Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources for learning about Text Mining and Natural Language Processing",
